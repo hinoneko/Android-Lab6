@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="sky_background">#E3F2FD</color>
+
+    <color name="platform_normal">#4CAF50</color>
+    <color name="platform_moving">#2196F3</color>
+    <color name="platform_breakable">#F44336</color>
+    <color name="platform_spring">#FFC107</color>
+    <color name="platform_spring_indicator">#FF5722</color>
+
+    <color name="doodler_body">#8BC34A</color>
+
+    <color name="score_text">#1A237E</color>
+    <color name="game_over_overlay">#A0000000</color>
+    <color name="game_over_sub_text">#CFD8DC</color>
+</resources>

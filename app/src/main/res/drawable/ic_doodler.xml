@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <path
+        android:fillColor="@color/doodler_body"
+        android:pathData="M 1,28 A 27,27 0 0 1 55,28 A 27,27 0 0 1 1,28 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 9,20 A 7,7 0 0 1 23,20 A 7,7 0 0 1 9,20 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 33,20 A 7,7 0 0 1 47,20 A 7,7 0 0 1 33,20 Z" />
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 12.5,20 A 3.5,3.5 0 0 1 19.5,20 A 3.5,3.5 0 0 1 12.5,20 Z" />
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 36.5,20 A 3.5,3.5 0 0 1 43.5,20 A 3.5,3.5 0 0 1 36.5,20 Z" />
+
+</vector>
